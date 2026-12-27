@@ -2,32 +2,12 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'none'; script-src-attr 'none'; frame-src 'none'; connect-src 'none'; worker-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Удаление данных — Merra Booking</title>
-<style>
-  @font-face { font-family:'Bebas Neue'; src:url('../assets/fonts/bebas-neue.ttf') format('truetype'); font-weight:400; font-display:swap; }
-  @font-face { font-family:'DM Sans'; src:url('../assets/fonts/dm-sans-400.ttf') format('truetype'); font-weight:400; font-display:swap; }
-  @font-face { font-family:'DM Sans'; src:url('../assets/fonts/dm-sans-700.ttf') format('truetype'); font-weight:700; font-display:swap; }
-  @font-face { font-family:'DM Mono'; src:url('../assets/fonts/dm-mono-400.ttf') format('truetype'); font-weight:400; font-display:swap; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  :root { --bg0:#0D0D0D; --card:#1A1A1A; --line:#2A2A2A; --amber:#EF9F27; --txt:#F5F3EE; --mut:#888888;
-          --font-display:'Bebas Neue', Impact, sans-serif; --font-body:'DM Sans', system-ui, sans-serif; --font-mono:'DM Mono', monospace; }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-  body { background: var(--bg0); color: var(--txt); font-family: var(--font-body); line-height:1.7; padding:32px 20px 64px;
-         background-image: radial-gradient(circle at top, rgba(239,159,39,0.08), #0D0D0D 26%); }
-  .doc { max-width: 760px; margin: 0 auto; }
-  .back { font-family: var(--font-mono); font-size: 12px; letter-spacing: 1px; text-transform: uppercase;
-          color: var(--mut); text-decoration: none; display: inline-block; margin-bottom: 28px; }
-  .back:hover { color: var(--amber); }
-  h1 { font-family: var(--font-display); font-weight: 400; font-size: 42px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
-  .meta { font-family: var(--font-mono); font-size: 12px; color: var(--dim); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px; }
-  h2 { font-size: 16px; font-weight: 700; margin: 26px 0 10px; color: var(--txt); }
-  p, li { font-size: 15px; color: #b9b9c0; }
-  ul { padding-left: 20px; margin: 10px 0; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 26px; margin: 18px 0; }
-  a { color: var(--amber); text-decoration: none; } a:hover { color: #FFB84D; }
-  code { font-family: var(--font-mono); font-size: 13px; background:#232323; border:1px solid var(--line); border-radius:4px; padding:1px 7px; color:#d9d9dc; }
-</style>
+<link rel="icon" href="../assets/merra.png">
+<link rel="stylesheet" href="../assets/merra.css">
 </head>
 <body>
 <div class="doc">
@@ -36,8 +16,8 @@
   <p class="meta">Data Deletion Instructions · Обновлено 27 декабря 2026</p>
 
   <h2>Как запросить удаление</h2>
-  <p>Запросы по демо принимает ИП Merra Booking. Не прикладывайте документы, коды доступа или переписку посторонних людей.</p>
-  <p>Направьте запрос на <a href="mailto:team@merrabooking.me">team@merrabooking.me</a> с темой «Удаление данных».</p>
+  <p>Запросы по демо принимает команда Merra Booking. Не прикладывайте документы, коды доступа или переписку посторонних людей.</p>
+  <p>Направьте запрос на <!--email_off--><a href="mailto:team@merrabooking.me">team@merrabooking.me</a><!--/email_off--> с темой «Удаление данных».</p>
 
   <h2>Какие данные можно удалить</h2>
   <ul>
@@ -56,7 +36,7 @@
   <p>Для защиты от запросов посторонних лиц мы можем попросить подтвердить принадлежность номера: отправить с этого номера любое сообщение демо-боту перед выполнением удаления.</p>
 
   <h2>Сроки удаления</h2>
-  <p>Удаление выполняется в течение <strong style="color:var(--txt)">10 рабочих дней</strong> с момента подтверждения принадлежности данных. Мы сообщим о выполнении ответным письмом.</p>
+  <p>Удаление выполняется в течение <strong>10 рабочих дней</strong> с момента подтверждения принадлежности данных. Мы сообщим о выполнении ответным письмом.</p>
 
   <h2>Технические журналы</h2>
   <p>Минимальные технические журналы безопасности (без текстов сообщений) могут сохраняться ограниченное время — это необходимо для защиты сервиса от злоупотреблений и атак.</p>
@@ -65,7 +45,7 @@
   <p>Подробности — в <a href="../privacy.html">Политике конфиденциальности</a>. Также доступны <a href="../terms.html">Условия использования</a>.</p>
 
   <div class="card">
-    <p style="font-size:13.5px"><strong style="color:var(--txt)">Data deletion (EN).</strong> To request deletion from individual entrepreneur Merra Booking, email <a href="mailto:team@merrabooking.me">team@merrabooking.me</a> with subject "Data deletion": include your WhatsApp number, the approximate date/time of the conversation. Deletion is completed within 10 business days after ownership is confirmed (we may ask you to send any message to the demo bot from that number). Minimal security logs without message texts may be retained for a limited period. See the <a href="../privacy.html">Privacy Policy</a>.</p>
+    <p><strong>Data deletion (EN).</strong> To request deletion of your Merra Booking demo data, email <!--email_off--><a href="mailto:team@merrabooking.me">team@merrabooking.me</a><!--/email_off--> with subject "Data deletion": include your WhatsApp number, the approximate date/time of the conversation. Deletion is completed within 10 business days after ownership is confirmed (we may ask you to send any message to the demo bot from that number). Minimal security logs without message texts may be retained for a limited period. See the <a href="../privacy.html">Privacy Policy</a>.</p>
   </div>
 </div>
 </body>

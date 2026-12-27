@@ -25,7 +25,7 @@ OpenAI is used only for private testing and must not appear in public website co
 
 Keep `/privacy.html` public and accessible without authentication. It must:
 
-- identify Merra Booking as the current individual operator and list `team@merrabooking.me`;
+- identify the registered operator in the consent process and list `team@merrabooking.me`;
 - state the pre-launch/demo status and lack of IP/LLP registration without presenting a fictional company;
 - distinguish the static website from any future WhatsApp bot;
 - describe only actual data flows and providers;
